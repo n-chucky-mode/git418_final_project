@@ -30,15 +30,6 @@ themeBtn.addEventListener("click", function(){
 
  
 
- //open pop up when image is clicked
- galleryImages.forEach(function(image){
-
-    image.addEventListener("click", function(){
-        imageModal.style.display = "flex";
-        modalImage.src = image.src;
-    });
- });
-
  //close popup
  closeModal.addEventListener("click", function(){
 
