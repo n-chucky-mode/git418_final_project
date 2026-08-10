@@ -1,0 +1,285 @@
+/* General page styles */
+body {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+        
+    
+}
+
+/* Header container */
+header {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 24px 40px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e5f5e0;
+}
+
+/* Main website title */
+h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Tagline below title */
+header p {
+    margin: 6px 0 0;
+}
+
+/* Navigation links */
+nav a {
+    margin: 0 12px;
+    color: #222222;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Dark mode button */
+#themeBtn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #222222;
+    color: white;
+    cursor: pointer;
+}
+
+/*Dark mode styles*/
+.dark-mode header{
+    background-color: #333333;
+
+}
+/*Dark mode navigation links*/
+.dark-mode nav a{
+    color: white;
+
+}
+
+/*Dark mode page colors*/
+.dark-mode{
+    background-color: #222222;
+    color: white;
+}
+
+.dark-mode #game,
+.dark-mode #artWorkDisplay,
+.dark-mode #contact{
+    background-color: #2f3d2f;
+    color: white;
+}
+/**************Gallery Section****************/
+#gallery{
+    width: 1280px;
+    margin: 40px auto;
+    padding: 40px;
+    box-sizing: border-box;
+
+}
+/*gallery images*/
+.galleryItem img{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    
+}
+.galleryItem img{
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.galleryItem img:hover{
+    transform: scale(1.05);
+}
+
+/*gallery grid layout*/
+.gridContainer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+/*Individual gallery item*/
+.galleryItem{
+    text-align: center;
+}
+/*Artwork display card*/
+#artWorkDisplay{
+    max-width: 600px;
+    padding: 24px;
+    background-color: #e5f5e0;
+    border-radius: 16px;
+
+}
+/*Featured Artwork image*/
+#artWorkDisplay img{
+    width: 70%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+#artWorkDisplay h3{
+    margin-top: 20px;
+    font-size: 26px;
+}
+/*Artwork description*/
+#artWorkDisplay p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/*****************contact section*******************/
+#contact{
+    width: 1280px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #e5f5e0;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+/*contact form layout*/
+#contactForm{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+/*contact form labels*/
+#contactForm label{
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+/*Contact form inputs*/
+#contactForm input,
+#contactForm textarea{
+    margin-top: 6px;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/*Contact form button*/
+#contactForm button{
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #222222;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#contactForm textarea{
+    min-height: 120px;
+    resize: vertical;
+
+}
+.errorMessage{
+    color: #8b0000;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+/*Footer*/
+footer{
+    background-color: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    width: 1280px;
+    margin: 60px auto 0;
+    box-sizing: border-box;
+}
+
+.socialLinks{
+    margin-top: 10px;
+}
+
+.socialLinks a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.socialLinks a:hover{
+    text-decoration: underline;
+}
+/*game input*/
+#game{
+    width: 1280px;
+    margin: 40px auto;
+    background-color: #e5f5e0;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+#game input{
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+#guessInput{
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/*game button*/
+#guessBtn{
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #222222;
+    color: white;
+    cursor: pointer;
+}
+/*game result*/
+#gameResult{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/*Image popup*/
+#imageModal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+#modalImage{
+    max-width: 90%;
+    max-height: 90%;
+}
+#closeModal{
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+#about,
+#galleryGrid,
+#game{
+    width: 1280px;
+    margin: 40px auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+#artWorkDisplay{
+    max-width: 900px;
+}

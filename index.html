@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Gloria Garcia Studio</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <!-- Website Header -->
+    <header>
+        <!-- Site title and tagline-->
+        <div>
+            <h1>Gloria Garcia Studio</h1>
+            <p>Original Paintings, Digital Art, and Graphic Design</p>
+        </div>
+        <!--Main Navigation-->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#game">Contest</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <!--Light/Dark Mode Toggle Button Required-->
+        <button id="themeBtn" type="button">Dark Mode</button>
+    </header>
+
+
+     <!--***************Guessing Game Section**************************-->
+     <section id="game">
+        <h2>Artwork Contest Game</h2>
+        <p>
+            Guess a number between 1 and 10. If your number matches the 
+            random number, you win!
+        </p>
+    
+        <label  for="guessInput">Enter your guess: </label>
+        <input type="number" id="guessInput" min="1" max="10">
+    
+        <button id="guessBtn" type="button">Play Game</button>
+    
+        <p id="gameResult"></p>
+        </section>
+    <section id="gallery">
+        <h2>Featured Artwork</h2>
+        
+    
+       <!-- ******** Product Display Area **********-->
+       <div id="artWorkDisplay">
+       <img id="artImage" src="images/franken_bride.jpg" alt="Featured Artwork">
+       <h3 id="artTitle">Franken Bride</h3>
+       <p id="artDescription">
+            A dark fantasy digital illustration inspired by transformation, beauty, and gothic character design.
+       </p>
+
+       <!--*****Artwork switcher buttons******-->
+       <button id="art1Btn" type="button">Franken Bride</button>
+       <button id="art2Btn" type="button">Azul, Por Ti</button>
+       <button id="art3Btn" type="button">Vil's Alice</button>
+       <button id="art4Btn" type="button">Cosa Nostra</button>
+       </div>
+    </section><!--end about section-->
+
+    <!--************** About Section **************-->
+    <section id="about">
+    <h2>About the Artist</h2>
+    <p>
+       Hi, I'm Gloria Garcia, a digital artist, designer, and full-stack web development student. 
+       My artwork combines imagination, storytelling, and creativity through both digital illustration and traditional media.
+       Drawing inspiration from Chicano culture, Mexican folklore, fantasy, and themes of life and death, I create artwork that blends cultural storytelling with dark, 
+       imaginative visuals and vibrant color. 
+    </p> 
+    <p>
+        This portfolio showcases a collection of original artwork that reflects my growth as an artist and designer. 
+        Each piece represents a unique creative process and serves as an opportunity to share my passion for art, design, and visual storytelling with others.
+    </p>
+    </section>
+   
+
+    <!--**************Gallery grid section**********************-->
+    <section id="galleryGrid">
+        <h2>Artwork Gallery</h2>
+        <div class="gridContainer">
+            
+            <div class="galleryItem">
+                <h3>Franken Bride</h3>
+                <h3>Digital</h3>
+                
+                <img id = "gallery1" src="images/franken_bride.jpg" alt="Franken Bride Digital Artwork">
+                
+            </div>
+
+            <div class="galleryItem">
+                <h3>Azul, Por Ti</h3>
+                <h3>Acrylic on Canvas(16in x 20in)</h3>
+                <img id = "gallery2" src="images/garcia_azul_por_ti.jpg" alt="Azul, Por Ti Acrylic Painting">
+                
+            </div>
+
+            <div class="galleryItem">
+                <h3>Vil's Alice</h3>
+                <h3>Acrylic on Canvas(20in x 16in)</h3>
+                <img id = "gallery3" src="images/vils_alice.jpg" alt="Vils Alice, Acrylic Painting">
+                
+            </div>
+            <div class="galleryItem">
+                <h3>Cosa Nostra</h3>
+                <h3>Acrylic on Canvas(20in x 16in)</h3>
+                <img id = "gallery4" src="images/garcia_cosa_nostra.jpg" alt="Cosa Nostra, Acrylic Painting">
+                
+            </div>
+
+        </div>
+    </section>
+    <!--*************Contact Section**********************-->
+    <section id = "contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Interested in my artwork, commissions, or creative projects?
+            Feel free to send me a message.
+        </p>
+
+        <!--Form-->
+        <form id="contactForm">
+            <label for="name">Name: </label>
+            <input type="text" id="name">
+            <div id="nameError" class="errorMessage"></div>
+
+            <label for="email">Email:  </label>
+            <input type="text" id="email">
+            <div id="emailError" class="errorMessage"></div>
+
+            <label for="phone">Phone Number: </label>
+            <input type="tel" id="phone">
+            <div id="phoneError" class="errorMessage"></div>
+
+            <label>Preferred Contact Method </label>
+
+            <div class="contactChoice">
+              
+                <input type="radio" id="contactEmail" name="contactMethod" value="Email">
+                <label for="contactEmail">Email </label>
+
+                <input type="radio" id="contactPhone" name="contactMethod" value="Phone">
+                <label for="contactPhone">Phone </label>
+
+            </div>
+            <div id="contactMethodError" class="errorMessage"></div>
+
+            <label for="message">Message: </label>
+            <textarea id="message" name="message"></textarea>
+
+            <div id="messageError" class = "errorMessage"></div>
+
+            <div id="successMessage"></div>
+
+            <button type="submit">Send message</button>
+        </form>
+
+    </section>
+    
+    <!--**********Footer Section******************-->
+    <footer>
+        <p>&copy; 2026 Gloria Garcia Studio. All rights reserved.</p>
+
+        <div class="socialLinks">
+            <a href="https://www.instagram.com/arte_de_gloria/" target="_blank">Instagram</a>
+        
+            <a href="https://www.behance.net/gallery/251692075/GIT-417-Final" target="_blank">Behance</a>
+        
+            <a href="https://github.com/n-chucky-mode" target="_blank">GitHub</a>
+        </div>
+    </footer>
+
+    <!--Image Popup-->
+    <div id="imageModal">
+        <span id="closeModal">&times;</span>
+        <img id="modalImage" src="" alt="Expanded Artwork">
+    </div>
+</body>
+
+</html>
