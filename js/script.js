@@ -23,20 +23,6 @@ themeBtn.addEventListener("click", function(){
     }
 });
 
- //image group elements
- const imageModal = document.getElementById("imageModal");
- const modalImage = document.getElementById("modalImage");
- const closeModal = document.getElementById("closeModal");
-
- 
-
- //close popup
- closeModal.addEventListener("click", function(){
-
-    imageModal.style.display = "none";
- });
-
- 
 
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
