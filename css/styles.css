@@ -87,23 +87,24 @@ nav a :hover{
 
 /* hero text */
 .heroContent{
-    max-width: 700px;
+    width: 45px;
 }
 
 .heroContent h2{
-    margin: 0 0 10px;
-    font-size: 56px;
+    margin: 0 0 12px;
+    font-size: 52px;
 }
 
 .heroTagline{
+    margin: 0 0 20px;
     font-size: 24px;
     font-weight: bold;
-    color: #681e24;
 }
 
 .heroContent p{
     font-size: 20px;
-    line-height: 1.6px;
+    line-height: 1.5px;
+    margin-top: 24px;
 }
 
 /*view work button */
@@ -121,6 +122,24 @@ nav a :hover{
     background-color: #1c1a19;
 }
 
+/*hero artwork*/
+.heroImage{
+    width: 48px;
+}
+.heroImage img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+.heroContent a{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #1c1c1c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
 body{
     margin: 0;
     font-family: "Cormorant Garamond", serif;
