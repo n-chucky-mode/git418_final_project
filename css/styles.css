@@ -84,6 +84,14 @@ nav a {
     width: 900px;
     margin: auto;
 }
+/*carousel images*/
+#featuredCarousel img{
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
 /*****************contact section*******************/
 #contact{
     width: 1280px;
