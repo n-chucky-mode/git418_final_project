@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "title":"Franken Bride",
+        "image":"images/franken_bride.jpg",
+        "medium": "Digital Art",
+        "description": "A dark fantasy illustration inspired by transforamtion, beauty, and gothic character design."
+    },
+    {
+        "id": 2,
+        "title":"Azul, Por Ti",
+        "image": "images/garcia_azul_por_ti.jpg",
+        "medium": "Acrylic Painting",
+        "description": "A portrait inspired by Mexican cultural symbolism, grief, love, death, bold color, and expressive character design."
+    },
+    {
+        "id": 3,
+        "title":"Vil's Alice",
+        "image":"images/vils_alice.jpg",
+        "medium": "Acrylic Painting",
+        "description": "A dark interpretation of Alice in Wonderland."
+    },
+    {
+        "id": 4,
+        "title":"Cosa Nostra",
+        "image":"images/garcia_cosa_nostra.jpg",
+        "medium": "Acrylic Painting",
+        "description": "A piece inspired by Chicano culture, Mexican symbolism, identity, heritage, and darker visual themes."
+    }
+]
+
