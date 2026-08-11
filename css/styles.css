@@ -254,3 +254,17 @@ footer{
 }
 
 
+/* artwork grid */
+#artworkGrid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/*individual artwork cards*/
+.artworkCard{
+    background-color: #bdbdbd;
+    padding: 20px;
+    box-sizing: border-box;
+}
