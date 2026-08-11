@@ -64,72 +64,9 @@ nav a {
     color: white;
 }
 
-.dark-mode #game,
-.dark-mode #artWorkDisplay,
 .dark-mode #contact{
     background-color: #2f3d2f;
     color: white;
-}
-/**************Gallery Section****************/
-#gallery{
-    width: 1280px;
-    margin: 40px auto;
-    padding: 40px;
-    box-sizing: border-box;
-
-}
-/*gallery images*/
-.galleryItem img{
-    width: 350px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 12px;
-    cursor: pointer;
-    
-}
-.galleryItem img{
-    cursor: pointer;
-    transition: transform 0.3s;
-}
-.galleryItem img:hover{
-    transform: scale(1.05);
-}
-
-/*gallery grid layout*/
-.gridContainer{
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 30px;
-}
-/*Individual gallery item*/
-.galleryItem{
-    text-align: center;
-}
-/*Artwork display card*/
-#artWorkDisplay{
-    max-width: 600px;
-    padding: 24px;
-    background-color: #e5f5e0;
-    border-radius: 16px;
-
-}
-/*Featured Artwork image*/
-#artWorkDisplay img{
-    width: 70%;
-    max-width: 500px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-    border-radius: 12px;
-}
-#artWorkDisplay h3{
-    margin-top: 20px;
-    font-size: 26px;
-}
-/*Artwork description*/
-#artWorkDisplay p{
-    font-size: 18px;
-    line-height: 1.5;
 }
 
 /*****************contact section*******************/
@@ -211,75 +148,5 @@ footer{
 .socialLinks a:hover{
     text-decoration: underline;
 }
-/*game input*/
-#game{
-    width: 1280px;
-    margin: 40px auto;
-    background-color: #e5f5e0;
-    border-radius: 16px;
-    box-sizing: border-box;
-}
-#game input{
-    padding: 10px;
-    margin: 10px 0;
-    font-size: 16px;
-}
 
-#guessInput{
-    padding: 10px;
-    margin: 10px 0;
-    font-size: 16px;
-}
 
-/*game button*/
-#guessBtn{
-    padding: 10px 18px;
-    border: none;
-    border-radius: 20px;
-    background-color: #222222;
-    color: white;
-    cursor: pointer;
-}
-/*game result*/
-#gameResult{
-    margin-top: 20px;
-    font-weight: bold;
-}
-
-/*Image popup*/
-#imageModal{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.9);
-    justify-content: center;
-    align-items: center;
-}
-#modalImage{
-    max-width: 90%;
-    max-height: 90%;
-}
-#closeModal{
-    position: absolute;
-    top: 20px;
-    right: 40px;
-    color: white;
-    font-size: 40px;
-    cursor: pointer;
-}
-
-#about,
-#galleryGrid,
-#game{
-    width: 1280px;
-    margin: 40px auto;
-    padding: 40px;
-    box-sizing: border-box;
-}
-
-#artWorkDisplay{
-    max-width: 900px;
-}
