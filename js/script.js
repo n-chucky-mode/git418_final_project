@@ -29,6 +29,16 @@ $(function(){
     $("#accordion").accordion();
 });
 
+//creates a carousel for the featured artwork
+$(function(){
+    $("#featuredCarousel").slick({
+        arrows: true,
+        dots: true,
+        autoplay: false
+    });
+});
+
+
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
 
