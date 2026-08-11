@@ -85,8 +85,24 @@ $("#artworkGrid").on("click", ".favoriteBtn", function(){
             return artwork.id === artworkId;
         });
 
-        //save the selected art in local storage
-        localStorage.setItem("favoriteArtwork", JSON.stringify(selectedArtwork));
+        ///get favs already saved
+        let favorites = JSON.parse(localStorage.getItem("favoriteArtworks")) || [];
+
+        //check if artwork is already saved
+        const alreadySaved = favorites.some(function(artwork){
+            return artwork.id === selectedArtwork.id;
+        });
+
+        //add only if not saved
+        if(!alreadySaved){
+            favorites.push(selectedArtwork);
+
+            //save the updated favs array
+            localStorage.setItem(
+                "favoriteArtworks",
+                JSON.stringify(favorites)
+            );
+        }
         
 });
 
