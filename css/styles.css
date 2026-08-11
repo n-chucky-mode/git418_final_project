@@ -341,3 +341,22 @@ footer{
     border: 1px solid #8f8f8f;
     line-height: 1.5;
 }
+
+/*dark mode accordion */
+.dark-mode #accordion .ui-accordion-content{
+    background-color: #333333;
+    color: white;
+    border-color: #555555; 
+} 
+
+/*dark mode hero*/
+body.dark-mode .hero{
+    background-color: #333333;
+    color: #ffff;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .hero h2,
+body.dark-mode .hero p{
+    color: #ffff;
+}
