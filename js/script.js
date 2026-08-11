@@ -69,7 +69,15 @@ $.ajax({
         );
     }
 });
+//save work as favorite
+//this event runs whrn a save fav btn is clicked
+$("#artworkGrid").on("click", ".favoriteBtn", function(){
 
+        //get the artwork id stored in the button
+        const artworkId = $(this).data("id");
+
+        console.log("Artwork ID:", artworkId);
+});
 
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
