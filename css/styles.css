@@ -360,3 +360,37 @@ body.dark-mode #home h2,
 body.dark-mode #home p{
     color: #ffff;
 }
+
+/*artwork lightbox*/
+.artworkLightbox{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    z-index: 1000;
+}
+
+/*show lightbox*/
+.artworkLightbox.showLightbox{
+    display: flex;
+}
+
+/*enlarged artwork*/
+#lightboxImage{
+    max-width: 90%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+/*close button*/
+#closeLightbox{
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 48px;
+    cursor: pointer;
+}
