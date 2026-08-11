@@ -77,7 +77,7 @@ nav a :hover{
 
 /*hero section */
 #home{
-    min-height: 500px;
+    min-height: 400px;
     background-color: #bdbdbd;
     display: flex;
     align-items:center;
