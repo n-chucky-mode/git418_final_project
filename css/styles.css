@@ -75,6 +75,49 @@ nav a :hover{
     color: white;
 }
 
+/*hero section */
+#home{
+    min-height: 500px;
+    background-color: #f3ebdd;
+    display: flex;
+    align-items:center ;
+}
+
+/* hero text */
+.heroContent{
+    max-width: 700px;
+}
+
+.heroContent h2{
+    margin: 0 0 10px;
+    font-size: 56px;
+}
+
+.heroTagline{
+    font-size: 24px;
+    font-weight: bold;
+    color: #681e24;
+}
+
+.heroContent p{
+    font-size: 20px;
+    line-height: 1.6px;
+}
+
+/*view work button */
+.heroContent a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #681e24;
+    color: #f3ebdd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.heroContent a:hover{
+    background-color: #1c1a19;
+}
 /*main content sections*/
 #home,
 #featured,
