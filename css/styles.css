@@ -78,9 +78,11 @@ nav a :hover{
 /*hero section */
 #home{
     min-height: 500px;
-    background-color: #f3ebdd;
+    background-color: #bdbdbd;
     display: flex;
-    align-items:center ;
+    align-items:center;
+    justify-content: space-between;
+    gap: 60px;
 }
 
 /* hero text */
@@ -110,7 +112,7 @@ nav a :hover{
     margin-top: 20px;
     padding: 12px 24px;
     background-color: #681e24;
-    color: #f3ebdd;
+    color: #bdbdbd;
     text-decoration: none;
     font-weight: bold;
 }
@@ -122,8 +124,8 @@ nav a :hover{
 body{
     margin: 0;
     font-family: "Cormorant Garamond", serif;
-    background-color: #f7f6f2;
-    color: #1c1c1c;
+    background-color: #e0e0e0;
+    color: #1c1c1c
 }
 /*main content sections*/
 #home,
@@ -161,7 +163,7 @@ body{
     width: 1280px;
     margin: 40px auto;
     padding: 40px;
-    background-color: #e5f5e0;
+    background-color: #bdbdbd;
     border-radius: 16px;
     box-sizing: border-box;
 }
