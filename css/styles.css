@@ -369,6 +369,7 @@ body.dark-mode #home p{
     background-color: rgba(0, 0, 0, 0.9);
     justify-content: center;
     z-index: 1000;
+    align-items: center;
 }
 
 /*show lightbox*/
@@ -392,5 +393,14 @@ body.dark-mode #home p{
     border: none;
     color: white;
     font-size: 48px;
+    cursor: pointer;
+}
+
+.artworkCard img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
     cursor: pointer;
 }
