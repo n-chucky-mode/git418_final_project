@@ -103,20 +103,30 @@ $("#artworkGrid").on("click", ".favoriteBtn", function(){
                 JSON.stringify(favorites)
             );
         }
+
+        //display all saved favs
+        displayFavorite(favorites);
         
 });
 
 //display the fav saved item
-function displayFavorite(artwork){
+function displayFavorites(artwork){
 
-    const favoriteCard =`
-    <div class = "favoriteCard>
-    <img src = "${artwork.image}" alt ="${artwork.title}">
-    <h3>${artwork.title}</h3>
-    <p>${artwork.medium}</p>
-    </div>
-    `;
-    $("#favoriteDisplay").html(favoriteCard);
+    //clear current favs
+    $("favoriteDisplay").html("");
+
+    favorites.forEach(function(artwork){
+        const favoriteCard = `
+        <div class = "favoriteCard">
+        <img src = "${artwork.image} alt = "${artwork.title}">
+        <h3>${artwork.title}</h3>
+        <p>${artwork.medium}</p>
+        </div>
+        `;
+
+        $("$favoriteDisplay").append(favoriteCard);
+
+    });
 }
 
 // Contact Form Validation
