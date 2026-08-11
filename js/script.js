@@ -135,7 +135,7 @@ function displayFavorites(favorites){
     });
 }   
 //remove artwork from favs
-$("favoriteDsiplay").on("click", ".removeFavoriteBtn", function(){
+$("#favoriteDisplay").on("click", ".removeFavoriteBtn", function(){
 
     //get id of artwork being removed
     const artworkId = $(this).data("id");

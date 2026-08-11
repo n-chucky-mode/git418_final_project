@@ -312,3 +312,32 @@ footer{
     display: block;
     margin: 0 auto 15px;
 }
+
+#accordion{
+    margin-top: 20px;
+}
+
+/*accordion headers*/
+#accordion .ui-accordion-header{
+    background-color: #bdbdbd;
+    color: #1c1a19;
+    border: 1px solid #8f8f8f;
+    font-family: "Comorant Garamond", serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*accordion header when open*/
+#accordion .ui-accordion-header{
+    background-color: #1c1c1c;
+    color: white;
+    border-color: #1c1c1c;
+}
+
+/*accordion content*/
+#accordion .ui-accordion-content{
+    background-color: #e0e0e0;
+    color: #1c1c1c;
+    border: 1px solid #8f8f8f;
+    line-height: 1.5;
+}
