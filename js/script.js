@@ -48,10 +48,27 @@ $.ajax({
 
             //create the html for each artwork card
             const artworkCard = `
-            <div class = "artworkCard" >`
-        })
+            <div class = "artworkCard" >
+            <img src=${artwork.image}" alt="${artwork.title}">
+            <h3>${artwork.title}</h3>
+            <p>${artwork.medium}</p>
+            <p>${artwork.description}</p>
+            <button type="button" class="favoriteBtn">
+            save favorite
+            </button>
+            </div>
+            `;
+            //adds the artwork card to the page
+            $("#artworkGrid").append(artworkCard);
+        });
+    },
+
+    error: function(){
+        $("#artworkGrid").html(
+            "<p>Artwork could not be loaded at this time.</p>"
+        );
     }
-})
+});
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
 
