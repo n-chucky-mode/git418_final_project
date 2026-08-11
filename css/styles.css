@@ -350,13 +350,13 @@ footer{
 } 
 
 /*dark mode hero*/
-body.dark-mode .hero{
+body.dark-mode #home{
     background-color: #333333;
     color: #ffff;
 }
 
-body.dark-mode .hero h1,
-body.dark-mode .hero h2,
-body.dark-mode .hero p{
+body.dark-mode #home h1,
+body.dark-mode #home h2,
+body.dark-mode #home p{
     color: #ffff;
 }
