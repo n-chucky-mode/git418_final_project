@@ -92,6 +92,13 @@ nav a {
     display: block;
     margin: 0 auto;
 }
+/*carousel captions*/
+#featuredCarousel figcaption{
+    text-align: center;
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
 /*****************contact section*******************/
 #contact{
     width: 1280px;
