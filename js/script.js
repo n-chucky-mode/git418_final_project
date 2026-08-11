@@ -105,29 +105,69 @@ $("#artworkGrid").on("click", ".favoriteBtn", function(){
         }
 
         //display all saved favs
-        displayFavorite(favorites);
+        displayFavorites(favorites);
         
 });
 
 //display the fav saved item
-function displayFavorites(artwork){
+function displayFavorites(favorites){
 
     //clear current favs
-    $("favoriteDisplay").html("");
+    $("#favoriteDisplay").html("");
 
     favorites.forEach(function(artwork){
         const favoriteCard = `
         <div class = "favoriteCard">
-        <img src = "${artwork.image} alt = "${artwork.title}">
+        <img src = "${artwork.image}" alt = "${artwork.title}">
         <h3>${artwork.title}</h3>
         <p>${artwork.medium}</p>
+
+        <button type="button"
+        class="removeFavoriteBtn"
+        data-id="${artwork.id}">
+        Remove Favorite
+        </button>
         </div>
         `;
 
-        $("$favoriteDisplay").append(favoriteCard);
+        $("#favoriteDisplay").append(favoriteCard);
 
     });
-}
+}   
+//remove artwork from favs
+$("favoriteDsiplay").on("click", ".removeFavoriteBtn", function(){
+
+    //get id of artwork being removed
+    const artworkId = $(this).data("id");
+
+    //get saved favs
+    let favorites = JSON.parse(localStorage.getItem("favoriteArtworks")) || [];
+
+    //remove selected art
+    favorites = favorites.filter(function(artwork){
+        return artwork.id !== artworkId;
+    });
+
+    //save updated artwork
+    localStorage.setItem(
+        "favoriteArtworks", JSON.stringify(favorites)
+    );
+
+    //update favs on page
+    displayFavorites(favorites);
+
+});
+    
+//load saved favs when the page opens
+    const savedFavorites = JSON.parse(
+    localStorage.getItem("favoriteArtworks")) || [];
+
+    //display favorites already saved
+    displayFavorites(savedFavorites);
+
+
+
+
 
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it

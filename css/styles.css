@@ -284,3 +284,31 @@ footer{
     border: none;
     cursor: pointer;
 }
+
+/**saved fav section */
+#favorites{
+    margin-top: 40px;
+}
+/* cont for saved favs*/
+#favoriteDisplay{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 20px;
+}
+/** individual favs */
+.favoriteCard{
+    background-color: #bdbdbd;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/*fav artwork image*/
+.favoriteCard img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
