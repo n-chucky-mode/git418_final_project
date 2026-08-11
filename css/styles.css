@@ -3,8 +3,7 @@ body {
     margin: 0;
     font-family: "Cormorant Garamond", serif;
         
-    
-}
+    }
 
 /* Header container */
 header {
@@ -67,6 +66,18 @@ nav a {
 .dark-mode #contact{
     background-color: #2f3d2f;
     color: white;
+}
+
+/*main content sections*/
+#home,
+#featured,
+#work,
+#studio,
+#about,
+#contact{
+    width: 1280px;
+    margin: 40px auto;
+    padding: 40px
 }
 
 /*****************contact section*******************/
