@@ -26,7 +26,10 @@ themeBtn.addEventListener("click", function(){
 /********************  jQuery UI Accordion ***************************** */
 //creates an accordion for the print studio section 
 $(function(){
-    $("#accordion").accordion();
+    $("#accordion").accordion({
+        collapsible: true,
+        active: false
+    });
 });
 
 //creates a carousel for the featured artwork
@@ -135,7 +138,7 @@ function displayFavorites(favorites){
     });
 }   
 //remove artwork from favs
-$("#favoriteDisplay").on("click", ".removeFavoriteBtn", function(){
+$("favoriteDisplay").on("click", ".removeFavoriteBtn", function(){
 
     //get id of artwork being removed
     const artworkId = $(this).data("id");
@@ -249,5 +252,22 @@ contactForm.addEventListener("submit", function(event){
 });
  
 
+//enlarge artwork when clicked
+//get the image and alt text that were clicked
+$("#artworkGrid").on("click", ".artworkCard img", function(){
+const imageSource = $(this).attr("src", imageSource);
+const imageAlt = $(this).attr("src", imageAlt);
 
+//add them to the lightbox
+$("#lightBoxImage").attr("src", imageSource);
+$("#lightBoxImage").attr("alt", imageAlt);
+//show lightbox
+$("artworkLightbox").addClass("showLightbox");
+
+});
+
+//close lightbox with the x function
+$("closeLightbox").on("click", function(){
+    $("#artworkLighbox").removeClass("showLighbox");
+});
  
