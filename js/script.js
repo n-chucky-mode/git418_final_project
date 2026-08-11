@@ -38,7 +38,20 @@ $(function(){
     });
 });
 
+//load artwork from json file
+$.ajax({
+    url: "data/artwork.json",
+    dataType: "json",
+    success: function(artworks){
+        //loop through each artwork object
+        artworks.forEach(function(artwork){
 
+            //create the html for each artwork card
+            const artworkCard = `
+            <div class = "artworkCard" >`
+        })
+    }
+})
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
 
