@@ -71,7 +71,7 @@ nav a :hover{
 }
 
 .dark-mode #contact{
-    background-color: #2f3d2f;
+    background-color: #333333;
     color: white;
 }
 
@@ -155,6 +155,9 @@ nav a :hover{
 #featuredCarousel{
     width: 900px;
     margin: auto;
+    border: 2px solid white;
+    padding: 15px;
+    box-sizing: border-box;
 }
 /*carousel images*/
 #featuredCarousel img{
