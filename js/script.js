@@ -53,7 +53,7 @@ $.ajax({
             <h3>${artwork.title}</h3>
             <p>${artwork.medium}</p>
             <p>${artwork.description}</p>
-            <button type="button" class="favoriteBtn">
+            <button type="button" class="favoriteBtn" data-id="${artwork.id}">
             save favorite
             </button>
             </div>
@@ -69,6 +69,8 @@ $.ajax({
         );
     }
 });
+
+
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
 
