@@ -87,7 +87,21 @@ $("#artworkGrid").on("click", ".favoriteBtn", function(){
 
         //save the selected art in local storage
         localStorage.setItem("favoriteArtwork", JSON.stringify(selectedArtwork));
+        
 });
+
+//display the fav saved item
+function displayFavorite(artwork){
+
+    const favoriteCard =`
+    <div class = "favoriteCard>
+    <img src = "${artwork.image}" alt ="${artwork.title}">
+    <h3>${artwork.title}</h3>
+    <p>${artwork.medium}</p>
+    </div>
+    `;
+    $("#favoriteDisplay").html(favoriteCard);
+}
 
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
