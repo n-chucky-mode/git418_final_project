@@ -118,6 +118,13 @@ nav a :hover{
 .heroContent a:hover{
     background-color: #1c1a19;
 }
+
+body{
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    background-color: #f3ebdd;
+    color: #1c1a19;
+}
 /*main content sections*/
 #home,
 #featured,
