@@ -38,11 +38,15 @@ $(function(){
     });
 });
 
+//stores artwork loaded from the json file
+let artworkData =[];
 //load artwork from json file
 $.ajax({
     url: "data/artwork.json",
     dataType: "json",
     success: function(artworks){
+        //store the artwork data for later use
+        artworkData = artworks;
         //loop through each artwork object
         artworks.forEach(function(artwork){
 
@@ -76,7 +80,13 @@ $("#artworkGrid").on("click", ".favoriteBtn", function(){
         //get the artwork id stored in the button
         const artworkId = $(this).data("id");
 
-        console.log("Artwork ID:", artworkId);
+        //find matching artwork in data
+        const selectedArtwork = artworkData.find(function(artwork){
+            return artwork.id === artworkId;
+        });
+
+        //save the selected art in local storage
+        localStorage.setItem("favoriteArtwork", JSON.stringify(selectedArtwork));
 });
 
 // Contact Form Validation
