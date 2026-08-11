@@ -138,7 +138,7 @@ function displayFavorites(favorites){
     });
 }   
 //remove artwork from favs
-$("favoriteDisplay").on("click", ".removeFavoriteBtn", function(){
+$("#favoriteDisplay").on("click", ".removeFavoriteBtn", function(){
 
     //get id of artwork being removed
     const artworkId = $(this).data("id");
@@ -255,19 +255,20 @@ contactForm.addEventListener("submit", function(event){
 //enlarge artwork when clicked
 //get the image and alt text that were clicked
 $("#artworkGrid").on("click", ".artworkCard img", function(){
-const imageSource = $(this).attr("src", imageSource);
-const imageAlt = $(this).attr("src", imageAlt);
+const imageSource = $(this).attr("src");
+const imageAlt = $(this).attr("alt");
 
 //add them to the lightbox
-$("#lightBoxImage").attr("src", imageSource);
-$("#lightBoxImage").attr("alt", imageAlt);
+$("#lightboxImage").attr("src", imageSource);
+$("#lightboxImage").attr("alt", imageAlt);
 //show lightbox
-$("artworkLightbox").addClass("showLightbox");
+$("#artworkLightbox").addClass("showLightbox");
 
 });
 
 //close lightbox with the x function
-$("closeLightbox").on("click", function(){
-    $("#artworkLighbox").removeClass("showLighbox");
+$("#closeLightbox").on("click", function(event){
+    event.stopPropagation();
+    $("#artworkLightbox").removeClass("showLightbox");
 });
  
