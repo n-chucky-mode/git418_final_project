@@ -23,6 +23,11 @@ themeBtn.addEventListener("click", function(){
     }
 });
 
+/********************  jQuery UI Accordion ***************************** */
+//creates an accordion for the print studio section 
+$(function(){
+    $("#accordion").accordion();
+});
 
 // Contact Form Validation
 // This section checks the form before allowing the user to submit it
