@@ -49,7 +49,7 @@ $.ajax({
             //create the html for each artwork card
             const artworkCard = `
             <div class = "artworkCard" >
-            <img src=${artwork.image}" alt="${artwork.title}">
+            <img src="${artwork.image}" alt="${artwork.title}">
             <h3>${artwork.title}</h3>
             <p>${artwork.medium}</p>
             <p>${artwork.description}</p>
