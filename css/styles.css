@@ -79,7 +79,11 @@ nav a {
     margin: 40px auto;
     padding: 40px
 }
-
+/*carousel styles*/
+#featuredCarousel{
+    width: 900px;
+    margin: auto;
+}
 /*****************contact section*******************/
 #contact{
     width: 1280px;
